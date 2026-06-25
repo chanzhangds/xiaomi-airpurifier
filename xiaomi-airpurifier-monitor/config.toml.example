@@ -1,0 +1,17 @@
+# 小米空气净化器监控配置
+# 复制为 config.toml 后按需修改;config.toml 已 gitignore,不会外泄
+# 优先级:命令行参数 > config.toml > 代码默认值
+
+# 绑定本机 LAN 源 IP,绕过 Clash/VPN 的 TUN 模式劫持 UDP
+# "auto" = 自动探测与设备同网段的本机 IP(推荐,换 WiFi 自适应)
+# 或写死 IP,如 "192.168.1.100"
+source_ip = "auto"
+
+# 并发查询数(默认 15,50 台建议 15-20)
+concurrency = 20
+
+# 单台设备查询超时秒数(默认 5)
+timeout = 5
+
+# 滤芯剩余百分比低于此值告警(默认 10)
+filter_warn = 10

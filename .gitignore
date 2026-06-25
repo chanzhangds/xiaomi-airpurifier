@@ -1,0 +1,19 @@
+# 敏感凭证:含设备 token / 本机 IP,切勿提交
+tokens.json
+xiaomi-airpurifier-monitor/devices.csv
+xiaomi-airpurifier-monitor/config.toml
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 报告输出(poll.py 默认存入 reports/,也兼容根目录散落的情况)
+reports/
+report_*.csv
+report_*.json
+*.log
+
+# macOS
+.DS_Store

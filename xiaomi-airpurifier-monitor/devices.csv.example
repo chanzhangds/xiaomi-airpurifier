@@ -1,0 +1,4 @@
+name,ip,token,protocol,model
+客厅净化器,192.168.1.101,a1b2c3d4e5f60718293a4b5c6d7e8f90,auto,
+主卧净化器,192.168.1.102,0123456789abcdef0123456789abcdef,miot,
+书房净化器,192.168.1.103,fedcba9876543210fedcba9876543210,miio,zhimi.airpurifier.m1
